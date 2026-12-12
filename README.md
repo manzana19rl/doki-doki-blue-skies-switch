@@ -6,6 +6,9 @@ que abre el juego directo, sin pasar por la lista de juegos de rpynx.
 
 Probado en una Switch con firmware 23.5.0. Funciona.
 
+> Este proyecto está hecho con ayuda de inteligencia artificial. El port, el atajo y este README
+> los hizo Buffy, el agente de [Freebuff](https://freebuff.com/), trabajando en la PC del autor.
+
 ## Descargar
 
 La última versión está en [Releases](https://github.com/manzana19rl/doki-doki-blue-skies-switch/releases).
@@ -183,3 +186,4 @@ después llama a `envSetNextLoad()` con el mismo comando que usa el loader:
 - **Doki Doki Literature Club**: Team Salvato.
 - **rpynx**: Nixentric y colaboradores.
 - **unrpyc**: CensoredUsername y colaboradores.
+- **Buffy (Freebuff)**: el agente de IA que hizo el port, el atajo y la documentación.
