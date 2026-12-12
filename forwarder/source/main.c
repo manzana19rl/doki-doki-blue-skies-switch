@@ -11,10 +11,17 @@
 #include <string.h>
 #include <sys/stat.h>
 
+#ifndef GAME_ID
+#define GAME_ID "doki-doki-blue-skies"
+#endif
+#ifndef TITLE
+#define TITLE   "Blue Skies"
+#endif
+
 #define ROOT    "sdmc:/switch/renpy-loader"
 #define RUNTIME ROOT "/runtimes/renpy-runtime.nro"
 #define LOADER  ROOT "/renpy-loader.nro"
-#define GAME    ROOT "/games/doki-doki-blue-skies"
+#define GAME    ROOT "/games/" GAME_ID
 
 static void hold_plus(const char *msg)
 {
@@ -46,7 +53,7 @@ int main(int argc, char **argv)
         return 1;
     }
     if (stat(GAME "/game", &st) != 0) {
-        hold_plus("Cannot find switch/renpy-loader/games/doki-doki-blue-skies/game.\n"
+        hold_plus("Cannot find " GAME "/game.\n"
                   "Copy the game folder to the SD card again.");
         return 1;
     }
@@ -59,7 +66,7 @@ int main(int argc, char **argv)
     if (applet != AppletType_Application && applet != AppletType_SystemApplication) {
         hold_plus("Full memory is needed.\n"
                   "Close this. On the HOME menu, hold R while you open any game.\n"
-                  "Then open Blue Skies from the Homebrew Menu.");
+                  "Then open " TITLE " from the Homebrew Menu.");
         return 1;
     }
 

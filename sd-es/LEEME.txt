@@ -1,0 +1,72 @@
+Doki Doki Blue Skies en Nintendo Switch - VERSION EN ESPAÑOL (rpynx)
+====================================================================
+
+ADENTRO DE ESTE ZIP HAY UNA CARPETA "switch".
+COPIALA EN LA RAIZ DE LA MICROSD. SI YA HAY UNA, UNE LAS DOS.
+
+
+QUE ES ESTO
+-----------
+Es el mod Doki Doki Blue Skies traducido al español, convertido para la Switch.
+Los textos, los menus y los graficos estan en español.
+
+La traduccion es del equipo de "Blue Skies Español" (Papu y otros). Este port
+solo la adapta a la Switch.
+
+
+COMO SE ABRE EN LA SWITCH
+-------------------------
+1. Pon la microSD en la Switch.
+2. En el menu HOME, elige un juego cualquiera y manten apretada la tecla R
+   mientras lo abres. No lo sueltes hasta que salga el menu Homebrew.
+3. Abre "renpy-loader" desde ahi.
+4. Elige "Doki Doki Blue Skies (Español)", apreta A y despues "Launch".
+
+Esto es importante: si lo abres desde el Album, el programa tiene poca
+memoria y el juego no arranca.
+
+
+ATAJO PARA ABRIR EL JUEGO DIRECTO (OPCIONAL)
+--------------------------------------------
+El archivo switch/BlueSkiesES.nro abre el juego sin pasar por la lista de rpynx.
+
+1. En el menu HOME, manten R al abrir un juego, como siempre.
+2. En el menu Homebrew elige "Blue Skies ES".
+
+El juego arranca directo. Si sale un aviso de memoria, cerralo y abri
+"Blue Skies ES" manteniendo R, igual que antes.
+
+
+COMO SE JUEGA
+-------------
+1. A = avanzar y elegir. B = atras. X = ocultar texto. Y = historial.
+   L y R = retroceder y avanzar. ZR = saltar. + = menu para guardar.
+
+La primera vez tarda mas: el juego compila los guiones.
+Las partidas se guardan en la microSD.
+
+
+SI YA TENES LA VERSION EN INGLES
+--------------------------------
+Las dos versiones pueden convivir. Esta usa la carpeta
+switch/renpy-loader/games/doki-doki-blue-skies-es, asi que no se pisa con la
+version en ingles. Cada una tiene sus propias partidas.
+
+
+COSAS QUE PUEDEN FALLAR
+-----------------------
+- Este juego no salio para Switch. Se convirtio a la fuerza. Puede tener
+  fallos raros, textos mal puestos o cierres.
+- La traduccion es de una version anterior del mod. Puede haber alguna frase
+  sin traducir.
+- No trae portada: sale la letra "D".
+- Si algo falla, los datos del error quedan en
+  switch/renpy-loader/logs/doki-doki-blue-skies-es/ dentro de la microSD.
+
+
+CREDITOS
+--------
+- Doki Doki Blue Skies: Blue Dissonance Development.
+- Traduccion al español: Papu y el equipo de Blue Skies Español.
+- Doki Doki Literature Club: Team Salvato.
+- rpynx: Nixentric y colaboradores.

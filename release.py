@@ -1,21 +1,30 @@
-"""Crea un release en GitHub y le sube un archivo.
+"""Crea un release en GitHub y le sube uno o mas archivos.
 
 Usa el token que ya guardo Git Credential Manager (el mismo del git push),
 asi que no hace falta pegar nada. Solo Windows/Git Bash con git instalado.
 
-    python release.py
+    python release.py TAG NOTAS.md ARCHIVO [ARCHIVO...]
+
+Ejemplo:
+
+    python release.py v1.0.1-es release-v1.0.1-es.md "D:/descargas/BlueSkies-ES-Atajo.zip"
 """
 
 import json
 import subprocess
+import sys
 import urllib.request
 from pathlib import Path
 
 REPO = "manzana19rl/doki-doki-blue-skies-switch"
-TAG = "v1.0.0"
-TITLE = "v1.0.0: atajo para abrir el juego directo"
-NOTES = Path("release-v1.0.0.md")
-ASSETS = [Path(r"D:\descargas\BlueSkies-AccesoDirecto.zip")]
+
+if len(sys.argv) < 4:
+    raise SystemExit(__doc__)
+
+TAG = sys.argv[1]
+NOTES = Path(sys.argv[2])
+ASSETS = [Path(p) for p in sys.argv[3:]]
+TITLE = NOTES.read_text(encoding="utf-8").splitlines()[0].lstrip("# ").strip()
 
 
 def token():

@@ -21,3 +21,4 @@ forwarder/build/*.o
 forwarder/build/*.elf
 forwarder/build/*.nacp
 lint-full.txt
+sd-es/switch/renpy-loader/

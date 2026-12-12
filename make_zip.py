@@ -1,7 +1,15 @@
-import os, zipfile
+"""Arma el zip completo desde una carpeta.
 
-src = "sd"
-dst = r"D:\descargas\BlueSkies-Switch-rpynx.zip"
+    python make_zip.py                       # sd -> BlueSkies-Switch-rpynx.zip
+    python make_zip.py sd-es DESTINO.zip      # otra carpeta o destino
+"""
+
+import os
+import sys
+import zipfile
+
+src = sys.argv[1] if len(sys.argv) > 1 else "sd"
+dst = sys.argv[2] if len(sys.argv) > 2 else r"D:\descargas\BlueSkies-Switch-rpynx.zip"
 
 with zipfile.ZipFile(dst, "w", zipfile.ZIP_STORED, allowZip64=True) as z:
     for root, dirs, files in os.walk(src):
