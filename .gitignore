@@ -1,0 +1,23 @@
+# Copia de trabajo del juego (no se publica)
+bs/
+r2s-build/
+
+# Juego ya convertido para la microSD (archivos de los autores del mod)
+sd/switch/renpy-loader/
+
+# Zips y paquetes
+*.zip
+*.7z
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Compilados y cache
+__pycache__/
+*.pyc
+forwarder/build/*.o
+forwarder/build/*.elf
+forwarder/build/*.nacp
+lint-full.txt

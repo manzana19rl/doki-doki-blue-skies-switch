@@ -1,0 +1,48 @@
+Doki Doki Blue Skies en Nintendo Switch (rpynx 0.1.0)
+=====================================================
+
+ADENTRO DE ESTE ZIP HAY UNA CARPETA "switch".
+COPIALA EN LA RAIZ DE LA MICROSD. SI YA HAY UNA, UNE LAS DOS.
+
+
+COMO SE ABRE EN LA SWITCH
+-------------------------
+1. Pon la microSD en la Switch.
+2. En el menu HOME, elige un juego cualquiera y manten apretada la tecla R
+   mientras lo abres. No lo sueltes hasta que salga el menu Homebrew.
+3. Abre "renpy-loader" desde ahi.
+
+Esto es importante: si lo abres desde el Album, el programa tiene poca
+memoria y el juego no arranca.
+
+
+ATAJO PARA ABRIR EL JUEGO DIRECTO (OPCIONAL)
+-------------------------------------------
+El archivo switch/BlueSkies.nro abre el juego sin pasar por la lista de rpynx.
+
+1. Copia switch/BlueSkies.nro a la microSD (si ya esta, no hace falta).
+2. En el menu HOME, manten R al abrir un juego, como siempre.
+3. En el menu Homebrew elige "BlueSkies".
+
+El juego arranca directo. Si sale un aviso de memoria, cerralo y abri
+"BlueSkies" manteniendo R, igual que antes.
+
+
+COMO SE JUEGA
+-------------
+1. En la lista, elige "Doki Doki Blue Skies" y apreta A.
+2. Elige "Launch" y espera. La primera vez tarda mas: convierte los guiones.
+3. A = avanzar y elegir. B = atras. X = ocultar texto. Y = historial.
+   L y R = retroceder y avanzar. ZR = saltar. + = menu para guardar.
+
+Las partidas se guardan en la microSD.
+
+
+COSAS QUE PUEDEN FALLAR
+-----------------------
+- Este juego no salio para Switch. Se convirtio a la fuerza. Puede tener
+  fallos raros, textos mal puestos o cierres.
+- Puede haber escenas que no funcionan. Si se cierra, vuelve a abrirlo.
+- No trae portada: sale la letra "D".
+- Si algo falla, los datos del error quedan en
+  switch/renpy-loader/logs/doki-doki-blue-skies/ dentro de la microSD.
