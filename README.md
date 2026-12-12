@@ -6,6 +6,10 @@ que abre el juego directo, sin pasar por la lista de juegos de rpynx.
 
 Probado en una Switch con firmware 23.5.0. Funciona.
 
+## Descargar
+
+La última versión está en [Releases](https://github.com/manzana19rl/doki-doki-blue-skies-switch/releases).
+
 > Este repositorio **no incluye** archivos del juego. Los guiones e imágenes son del mod
 > original y son de sus autores. Aquí solo están las herramientas, los arreglos y el atajo.
 
