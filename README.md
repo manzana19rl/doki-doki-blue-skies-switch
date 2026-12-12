@@ -79,6 +79,11 @@ después llama a `envSetNextLoad()` con el mismo comando que usa el loader:
 - No tiene portada en la lista de rpynx; sale la letra "D".
 - Los datos de un error quedan en `switch/renpy-loader/logs/doki-doki-blue-skies/`.
 
+## En el futuro
+
+- **Versión en español del juego**: todavía no está. El juego está en inglés. La traducción la
+  voy a hacer más adelante.
+
 ## Créditos
 
 - **Doki Doki Blue Skies**: equipo del mod original.
